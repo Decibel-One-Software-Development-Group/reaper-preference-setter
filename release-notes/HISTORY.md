@@ -1,3 +1,12 @@
+- **3.3.0** — License… (in the SiRPS menu on a Mac, under Help on Windows)
+  shows this computer's Decibel One license: add the .d1license file, drop it
+  on the window, or on a Mac double-click it in Finder. About says whose
+  license it is, or "Student, teacher and non-pro use": SiRPS is free, with
+  every feature, for those uses, and nothing is ever locked. Help → Send
+  Feedback… opens a form already filled in with SiRPS and its version. The
+  SiRPS page has an All versions list, from 3.2.3 on. (3.2.4 was never released;
+  its Send Feedback is here.)
+
 - **3.2.3** — Keeps one rolling project backup instead of a new timestamped
   file on every save, which had left 54 in a two-hour recording. Auto-save is
   unchanged, so crash safety during a show is too.
